@@ -1,0 +1,6 @@
+001 Bit Maker Labs Main Assignment: Concept Pitch
+
+Assignment: Through the 12 weeks of this class, You will take an idea for an app - or feature of an app, and iterate it into a fully presentable and interactive concept. You can take one of the design challenges below, or if you want to design your own app or feature, that’s fine too - just be sure to have it approved before you start working on it so we can be sure you’re not taking on too big of a challenge for the timeframe. We want to keep these apps or features very simple, so we are not burying ourselves in functionality and scope. We want to keep the focus of this project on technique and design process.
+
+Fashion Advisor Concept: 
+A simple mobile application that uses what you have in your closet to inspire new outfits, combinations and configurations you may have never thought about. Extraordinary complex in the back-end, however elegant and simple on the front-end. Just log-in through facebook, answer a few registration questions to help us identify your target style and start seeing outfits currated specifically from your wardrobe. This contextually aware fashion partner-in-crime will help you wear your best no matter the occasion. 
